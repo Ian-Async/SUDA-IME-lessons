@@ -1,0 +1,84 @@
+{\rtf1\ansi\ansicpg936\cocoartf2638
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset134 PingFangSC-Regular;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28300\viewh17700\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 1.a=input("
+\f1 \'c7\'eb\'ca\'e4\'c8\'eb\'d2\'bb\'b8\'f6\'c1\'d0\'b1\'ed\'a3\'ba
+\f0 ")\
+a=eval(a)\
+b=len(a)\
+c=max(a)\
+d=min(a)\
+e=sum(a)\
+f=e/b\
+print("
+\f1 \'c1\'d0\'b1\'ed\'d6\'d0\'d4\'aa\'cb\'d8\'b5\'c4\'b8\'f6\'ca\'fd\'a3\'ac\'d7\'ee\'b4\'f3\'d6\'b5\'a3\'ac\'d7\'ee\'d0\'a1\'d6\'b5\'a3\'ac\'d7\'dc\'ca\'fd\'a3\'ac\'be\'f9\'d6\'b5\'b7\'d6\'b1\'f0\'ce\'aa\'a3\'ba
+\f0 ",b,c,d,e,f)\
+\
+2.a=[]\
+while True:\
+    x=input('
+\f1 \'c7\'eb\'ca\'e4\'c8\'eb\'d2\'bb\'b8\'f6\'b7\'d6\'ca\'fd\'a3\'ba
+\f0 ')\
+    a.append(float(x))\
+    while True:\
+        b=input('
+\f1 \'d2\'aa\'bc\'cc\'d0\'f8\'ca\'e4\'c8\'eb\'c2\'f0\'a3\'bf\'a3\'a8
+\f0 yes/no
+\f1 \'a3\'a9
+\f0 ')\
+        break\
+    if b=='no':\
+        break\
+\
+c=sum(a)/len(a)\
+print(c)\
+\
+3.x=[]\
+y=[]\
+a=eval(input('
+\f1 \'c7\'eb\'ca\'e4\'c8\'eb\'d2\'bb\'b8\'f6\'c1\'d0\'b1\'ed\'a3\'ba
+\f0 '))\
+for i in a:\
+    if i%2==0:\
+        x.append(i)\
+    else:\
+        y.append(i)\
+y.sort()\
+x.sort()\
+y.extend(x)\
+print(y)\
+\
+4.import random\
+t=[]\
+x=[]\
+y=[]\
+for i in range(1,21):\
+    a=random.randint(0,101)\
+    i+=1\
+    t.append(a)\
+for i in t:\
+    if i%2==0:\
+        x.append(i)\
+    else:\
+        y.append(i)\
+y.sort()\
+x.sort()\
+y.extend(x)\
+print(y)\
+print('
+\f1 \'c6\'e6\'ca\'fd\'d3\'d0
+\f0 \{\}
+\f1 \'b8\'f6
+\f0 '.format(len(y)))\
+print('
+\f1 \'c5\'bc\'ca\'fd\'d3\'d0
+\f0 \{\}
+\f1 \'b8\'f6
+\f0 '.format(len(x)))\
+\
+5.a=[i for i in range(1900,2020) if i%4==0]\
+print(len(a)-1)}

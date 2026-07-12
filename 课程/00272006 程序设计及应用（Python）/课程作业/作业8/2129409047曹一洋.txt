@@ -1,0 +1,56 @@
+s = input("输入一个字符串string:")
+d = s[::-1]
+if d == s:
+    print("yes")
+else:
+    print("no")
+
+
+a = input('请输入一篇文章：')
+b = input('请输入被替换的字符：')
+c = input('请输入替换字符')
+d = a.replace(b, c)
+print(d)
+
+
+a = input('请输入一个只含字母和*的字符串')
+b = a.replace('*', '')
+c = a[::-1]
+d = 0
+for i in c:
+    if i == '*':
+        d = d + 1
+    else:
+        break
+for j in range(1, d+1):
+    b = b + '*'
+print(b)
+
+
+a = input('请输入一篇英文文章：')
+c = ''
+for i in a:
+    if 64 < ord(i) < 91:
+        b = (77-ord(i))*2+1+ord(i)
+        i = chr(b)
+    if 96 < ord(i) < 123:
+        b = (109 - ord(i)) * 2 + 1 + ord(i)
+        i = chr(b)
+    c = c + i
+print(c)
+
+
+a = input('请输入一篇文章：')
+d = a.replace('u', 'U')
+print(d)
+
+
+a = input('请输入一篇英文文章')
+s = a.split()
+s.append(' ')
+i = 0
+while s[i] != ' ':
+	while s[i] == s[i+1]:
+		s.pop(i)
+	i = i + 1
+print(' '.join(s[:-1]))

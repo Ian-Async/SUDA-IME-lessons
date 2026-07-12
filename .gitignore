@@ -1,0 +1,17 @@
+.DS_Store
+._*
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.msi
+*.iso
+*.dmg
+*.pkg
+venv/
+.venv/
+node_modules/
+build/
+dist/
